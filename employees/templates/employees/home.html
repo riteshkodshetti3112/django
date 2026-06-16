@@ -1,0 +1,29 @@
+{% extends 'employees/base.html' %}
+
+{% block title %}Home - Company Employee Portal{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to Company Employee Portal</h1>
+    <p>Manage your workforce efficiently with our powerful Django-powered system.</p>
+    <div class="nav-links">
+        <a href="{% url 'about' %}" class="btn">About Us</a>
+        <a href="{% url 'contact' %}" class="btn btn-outline">Contact Us</a>
+    </div>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>👥 Employee Management</h3>
+        <p>Easily manage employee records, roles, and departments.</p>
+    </div>
+    <div class="card">
+        <h3>🔒 Secure System</h3>
+        <p>Built with Django's security features to protect your data.</p>
+    </div>
+    <div class="card">
+        <h3>📊 Analytics</h3>
+        <p>Get insights into your workforce with powerful analytics.</p>
+    </div>
+</section>
+{% endblock %}
